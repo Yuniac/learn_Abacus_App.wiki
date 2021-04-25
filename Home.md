@@ -1,19 +1,19 @@
-Authors Agis Daniels, Yusuf Sabbagh
-Project Description: We intend to build an abacus application that assists in learning math B). the app should allow for someone to use an abacus on screen to do basic math and learn how it works 
+# Authors Agis Daniels, Yusuf Sabbagh
+
+## Project Description: 
+We intend to build an abacus application that assists in learning math B). The app should allow the user to use an abacus on the screen to do basic math and learn how it works.
 
 Must have:
-* an abacus that is functional and working.
-* follow along with the 4 basic math awps 
-* 
+* An abacus that is functional and working.
+* Follow along with the 4 basic math operations.
 
 Should have:
-* history of the users math interactions 
-* how to use an abacus section 
-* 
+* History of the user math interactions/operations.
+* How to use an abacus section.
 
-could have:
-* settings page regarding video and audio
-* ads xqcM
+Could have:
+* Settings page regarding video and audio.
+* Ads xqcM.
 
 
 technology:
