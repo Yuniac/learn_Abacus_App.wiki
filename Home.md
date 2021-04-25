@@ -16,5 +16,8 @@ Could have:
 * Ads xqcM.
 
 
-technology:
+Techonlogies (for now):
+* HTML
+* CSS
+* JS
 
